@@ -20,8 +20,8 @@ Commit the `.gitub/cibuildgem.yaml` file and push the changes on your GitHub rep
 
 ### Prepare your gem to load the right binary
 
-Precompiled binaries are only compatible for a specific ruby version. E.g. a binary compiled for Ruby 4, can't be
-used by users on Ruby 3.
+Precompiled binaries are only compatible for a specific ruby version. E.g. a binary compiled for Ruby 3.4, can't be
+used by users on Ruby 3.3.
 
 Due to a limitation on the RubyGems specification, it's not possible to publish gem with binary specific for a Ruby version.
 So to workaround this issue, cibuildgem packages a "fat gem". That is a gem that contains multiple binaries compiled against different Ruby version. At runtime, your gem would need to require the right binary.
