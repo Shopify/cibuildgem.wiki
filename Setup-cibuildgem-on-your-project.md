@@ -20,7 +20,8 @@ The workflow generated should work for most gems, but you can tweak it according
 
 Once the workflow lands on the default branch of your repository, visit the GitHub action page at `https://github.com/<replace with your repository>/actions/workflows/cibuildgem.yaml` and you'll be able to trigger it manually.
 
-<img width="1129" height="218" alt="image" src="https://github.com/user-attachments/assets/1d1d609b-4437-4feb-a47d-e7c2bce081ac" />
+<img width="852" height="158" alt="image" src="https://github.com/user-attachments/assets/084f2511-cf5a-4279-afd0-ebfddab71f84" />
+
 
 
 
