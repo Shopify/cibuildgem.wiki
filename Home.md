@@ -1,4 +1,4 @@
-[cibuilgem](https://rubygems.org/gems/cibuildgem) Is a tool to help maintainers release gems with precompiled binaries for various platforms.
+[cibuilgem](https://rubygems.org/gems/cibuildgem) Is a tool to help Ruby maintainers release gems with precompiled binaries for various platforms.
 
 ### Table of content
 
